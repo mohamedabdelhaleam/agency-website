@@ -1,6 +1,6 @@
-# Code Line — Agency Website
+# Triqly — Agency Website
 
-A bilingual (Arabic / English) one-page website for Code Line, built to the layout of the
+A bilingual (Arabic / English) one-page website for Triqly, built to the layout of the
 "Agency Website" Dribbble shot (black / white / red on a warm grey canvas, oversized
 condensed type, grid-lined hero).
 
@@ -39,7 +39,7 @@ assets/img/           project, about and banner images
   replaced with real screenshots.
 
 ## Logo
-Final logo: Code Line "01 Interlock monogram" (interlocked C + L), Archivo SemiBold wordmark
+Final logo: Triqly "01 Interlock monogram" (interlocked C + L), Archivo SemiBold wordmark
 outlined to paths, mono. Two lockups are used:
 
 - header: `assets/img/logo/code-line-compact-ink.svg` (mark + wordmark, no descriptor), ink

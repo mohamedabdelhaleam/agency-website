@@ -3,8 +3,8 @@
 
   var root = document.documentElement;
   var TITLES = {
-    ar: 'Code Line | استوديو برمجة وتصميم',
-    en: 'Code Line | Web & Software Studio'
+    ar: 'Triqly | استوديو برمجة وتصميم',
+    en: 'Triqly | Web & Software Studio'
   };
 
   /* ---------- Language ---------- */

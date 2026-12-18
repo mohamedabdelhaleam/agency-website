@@ -56,8 +56,10 @@ html[data-lang="ar"] .display{font-family:'Tajawal',sans-serif;font-weight:800;l
 .site-header{position:sticky;top:0;z-index:60;background:rgba(210,207,200,.86);backdrop-filter:blur(10px);transition:box-shadow .3s var(--ease),background .3s var(--ease)}
 .site-header.is-scrolled{box-shadow:0 1px 0 var(--line),0 10px 30px rgba(20,20,20,.06)}
 .header-inner{display:flex;align-items:center;gap:clamp(14px,3vw,44px);min-height:76px}
+.brand{display:inline-flex;flex-direction:column;align-items:flex-start;gap:5px}
+.brand-tag{font-size:9px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;line-height:1;color:rgba(20,20,20,.52)}
 .logo{display:inline-flex;align-items:center;line-height:0}
-.logo img,.logo svg{display:block;height:26px;width:auto;max-width:none}
+.logo img,.logo svg{display:block;height:28px;width:auto;max-width:none}
 .nav{display:flex;gap:clamp(14px,2.4vw,34px);margin-inline:auto}
 .nav a{font-size:12px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;position:relative;padding-block:6px;white-space:nowrap}
 html[data-lang="ar"] .nav a{font-size:13px;letter-spacing:0;font-weight:700}
@@ -244,7 +246,9 @@ html[dir="rtl"] .field select{background-position:18px 50%,13px 50%}
 .site-footer{position:relative;margin-top:clamp(40px,5vw,80px);border-top:1px solid rgba(255,255,255,.1)}
 .footer-top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;padding-block:clamp(26px,3vw,44px)}
 .footer-brand{max-width:340px}
-.logo-lg img,.logo-lg svg{height:44px}
+.brand-lg{gap:7px}
+.brand-lg .brand-tag{font-size:10px;color:rgba(239,236,230,.48)}
+.logo-lg img,.logo-lg svg{height:40px}
 .footer-brand p{margin-top:10px;color:rgba(239,236,230,.55);font-size:13px;line-height:1.7}
 .footer-nav{display:grid;gap:7px;justify-items:start}
 .fnav-title{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:rgba(239,236,230,.45);margin-bottom:2px}
