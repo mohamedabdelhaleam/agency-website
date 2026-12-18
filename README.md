@@ -37,3 +37,9 @@ assets/img/           project, about and banner images
   specializations) and the three review cards are placeholder marketing copy to confirm before publishing.
 - Project cards are labelled with real project names; images are stock placeholders to be
   replaced with real screenshots.
+
+## Swapping the logo
+The logo appears in the header and in the footer, and both are rendered from one place:
+`assets/js/logo.js` (the `LOGO` value at the top). Change it once and both update.
+Use a text lockup, an inline `<svg>`, or point it at an image file such as
+`assets/img/logo.svg`. No other file needs to change.

@@ -19,9 +19,8 @@
 
 <header class="site-header" id="siteHeader">
   <div class="wrap header-inner">
-    <a class="logo" href="#top" aria-label="Code Line">
-      <span class="logo-mark">CODELINE</span><span class="logo-dot">.</span>
-    </a>
+    <!-- Logo: rendered from assets/js/logo.js (single place to swap it) -->
+    <a class="logo" href="#top" aria-label="Code Line" data-logo></a>
 
     <nav class="nav" id="nav">
       <a href="#about"><span class="en">ABOUT</span><span class="ar">من نحن</span></a>
@@ -470,7 +469,7 @@
   <footer class="site-footer">
     <div class="wrap footer-top">
       <div class="footer-brand">
-        <a class="logo logo-lg" href="#top"><span class="logo-mark">CODELINE</span><span class="logo-dot">.</span></a>
+        <a class="logo logo-lg" href="#top" aria-label="Code Line" data-logo></a>
         <p><span class="en">Crafting fast, reliable software for growing brands.</span><span class="ar">بنبني سوفتوير سريع وموثوق لبراندات بتكبر.</span></p>
       </div>
       <nav class="footer-nav">
@@ -490,6 +489,7 @@
 </section>
 
 </main>
+<script src="assets/js/logo.js"></script>
 <script src="assets/js/main.js"></script>
 </body>
 </html>

@@ -274,6 +274,8 @@ html[data-lang="ar"] .fnav-title{font-size:12px;letter-spacing:0}
   .contact-grid{grid-template-columns:1fr}
 }
 @media (max-width:860px){
+  .hero-title{font-size:clamp(44px,13.4vw,110px)}
+  .hero-red{font-size:clamp(46px,16.4vw,120px)}
   .nav{position:fixed;inset:76px 0 auto;flex-direction:column;gap:0;background:var(--bg);padding:10px var(--pad) 22px;border-bottom:1px solid var(--line);transform:translateY(-120%);transition:transform .4s var(--ease);box-shadow:0 24px 40px rgba(20,20,20,.12)}
   .nav.is-open{transform:none}
   .nav a{padding:13px 0;border-bottom:1px solid var(--line);font-size:14px}
@@ -296,8 +298,8 @@ html[data-lang="ar"] .fnav-title{font-size:12px;letter-spacing:0}
   .review-grid .review-card:last-child{grid-column:auto}
 }
 @media (max-width:520px){
-  .hero-title{font-size:clamp(38px,11.6vw,64px)}
-  .hero-red{font-size:clamp(36px,12.4vw,64px)}
+  .hero-title{font-size:clamp(44px,15.2vw,72px)}
+  .hero-red{font-size:clamp(42px,17.6vw,84px)}
   .stats-inner{grid-template-columns:1fr 1fr}
   .works-row3{grid-template-columns:1fr}
   .works-row3 .work-card:last-child{grid-column:auto}
