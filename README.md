@@ -39,21 +39,23 @@ assets/img/           project, about and banner images
   replaced with real screenshots.
 
 ## Logo
-Final logo: Code Line "Negative C" mono mark, white on ink `#0B0F14`, from the brand kit
-(Clash Display SemiBold wordmark, negative-space C mark).
+Final logo: Code Line "01 Interlock monogram" (interlocked C + L), Archivo SemiBold wordmark
+outlined to paths, mono. Two lockups are used:
 
-The header and footer both render from one place: `assets/js/logo.js` (the `LOGO` value at
-the top). It holds the inline `currentColor` SVG, so the colour comes from CSS:
+- header: `assets/img/logo/code-line-compact-ink.svg` (mark + wordmark, no descriptor), ink
+  `#0B0F14` on the light `#D2CFC8` header, 26px high (kit minimum 20px)
+- footer: `assets/img/logo/code-line-horizontal-white.svg` (adds the "SOFTWARE COMPANY"
+  descriptor), white on the dark footer, 34px high (32px on mobile). The kit lists 44px as the
+  minimum height for the horizontal lockup, where the descriptor stays readable.
 
-    .logo     { color: #0B0F14 }   /* header, light #D2CFC8 background */
-    .logo-lg  { color: #FFFFFF }   /* footer, dark ink background */
+Both are painted from one place: `assets/js/logo.js`. The map at the top of that file holds the
+markup for each slot (`header`, `footer`), so a change there updates both. Colour is baked into
+the SVG files; size comes from CSS (`.logo img`, `.logo-lg img`).
 
-Size is set in CSS (`.logo svg { height: 26px }`, footer 34px / 32px on mobile). To swap the
-logo, replace the `LOGO` value with any markup, e.g.
-`'<img src="assets/img/logo/code-line-horizontal-ink.svg" alt="" height="26">'`.
-
-Unused variants from the kit are kept in `assets/img/logo/` (ink, white, currentColor).
+The rest of the kit is kept in `assets/img/logo/` (icon, vertical, compact-white,
+horizontal-ink, currentColor, block) for print, social and app use.
 
 Favicons at the site root, from the kit: `favicon.svg`, `favicon.ico` (16+32+48),
-`favicon-16.png`, `favicon-32.png`, `favicon-48.png`, `apple-touch-icon-180.png`,
-`icon-512.png`. Linked in `<head>`.
+`favicon-16.png`, `favicon-32.png`, `favicon-48.png`, `favicon-block-16/32/48.png` (white mark
+on an ink block, linked for dark tab bars), `apple-touch-icon-180.png`, `icon-512.png`. Linked
+in `<head>`.
