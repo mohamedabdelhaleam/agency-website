@@ -17,7 +17,7 @@
   --bg-soft:#dad6ce;
   --cream:#e7e3da;
   --ink:#141414;
-  --red:#e7000c;
+  --red:#E4572E;
   --muted:rgba(20,20,20,.62);
   --line:rgba(20,20,20,.14);
   --wrap:1320px;
@@ -69,7 +69,7 @@ html[data-lang="ar"] .nav a{font-size:13px;letter-spacing:0;font-weight:700}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;font-size:12px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;border-radius:2px;transition:transform .25s var(--ease),background .25s var(--ease),color .25s var(--ease)}
 html[data-lang="ar"] .btn{font-size:13px;letter-spacing:0;font-weight:700}
 .btn-red{background:var(--red);color:#fff}
-.btn-red:hover{background:#c30009;transform:translateY(-1px)}
+.btn-red:hover{background:#C4461F;transform:translateY(-1px)}
 .lang-btn{display:inline-flex;align-items:center;justify-content:center;min-width:42px;height:38px;border:1px solid rgba(20,20,20,.28);border-radius:2px;font-size:12px;font-weight:700;letter-spacing:.06em;transition:background .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease)}
 .lang-btn:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .burger{display:none;flex-direction:column;justify-content:center;gap:4px;width:40px;height:38px;border:1px solid rgba(20,20,20,.28);border-radius:2px}
